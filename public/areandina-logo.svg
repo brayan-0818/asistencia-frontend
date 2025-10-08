@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 40" role="img" aria-label="Universidad Areandina">
+  <title>Universidad Areandina</title>
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+  </defs>
+  <!-- Ícono (hoja estilizada) -->
+  <g transform="translate(8,4)">
+    <path d="M20 0 C 8 6, 6 22, 20 32 C 34 22, 32 6, 20 0 Z" fill="url(#g)"/>
+    <path d="M20 4 C 12 10, 10 20, 20 28" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="56" y="25" fill="#0f172a" font-family="system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif" font-size="18" font-weight="700">AREANDINA</text>
+  <text x="56" y="35" fill="#64748b" font-family="system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif" font-size="10" font-weight="600">Universidad</text>
+</svg>
